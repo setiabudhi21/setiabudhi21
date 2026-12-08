@@ -1,0 +1,12 @@
+# Setiabudhi21
+
+Security researcher. Life is about continuous learning.
+
+## Published security advisories
+
+- **Karakeep** — [GHSA-jwrw-6pf3-jh68](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-jwrw-6pf3-jh68) — Unbounded body buffering in browserless crawl (DoS) — CVSS 6.5 Medium — published 6 Dec 2026
+- **Karakeep** — [GHSA-27f4-j3r9-rx97](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-27f4-j3r9-rx97) — Unbounded body buffering in RSS feed fetch (DoS) — CVSS 6.5 Medium — published 6 Dec 2026
+- **Karakeep** — [GHSA-436r-8p59-w4c3](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-436r-8p59-w4c3) — Unbounded bookmark text and note size (database bloat / DoS) — CVSS 4.3 Medium — published 6 Dec 2026
+- **ntfy** — [GHSA-7xx5-g7x3-8c3r](https://github.com/binwiederhier/ntfy/security/advisories/GHSA-7xx5-g7x3-8c3r) — Email header injection via `{message}` placeholder in message title — CVSS 4.3 Medium — fixed in v2.38.4, 9 Dec 2026
+
+Credited as reporter on every advisory above.
