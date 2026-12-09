@@ -10,3 +10,14 @@ Security researcher. Life is about continuous learning.
 - **ntfy** — [GHSA-7xx5-g7x3-8c3r](https://github.com/binwiederhier/ntfy/security/advisories/GHSA-7xx5-g7x3-8c3r) — Email header injection via `{message}` placeholder in message title — CVSS 4.3 Medium — fixed in v2.38.4, 9 Dec 2026
 
 Credited as reporter on every advisory above.
+
+## ☕ Support My Work
+
+If you find my security research or responsible disclosures valuable, you're welcome to support my independent work with a small voluntary donation.
+
+There is absolutely no obligation. Your appreciation and commitment to improving security are already more than enough.
+
+- USDT / USDC (EVM networks): `0xdf3ceca46ae0c4040fef0c91e5b97e2515ae7b99`
+- ETH (Ethereum and supported EVM networks): `0xdf3ceca46ae0c4040fef0c91e5b97e2515ae7b99`
+- SOL / USDT (Solana): `GejG72LJo9QQy7vvAxn11v78rMVGyHQ15e55ZBttt3ny`
+- USDT (TRON / TRC20): `THbv9nUAson4y1i6Jv84bymUG4hScFYHWf`
