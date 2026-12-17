@@ -9,7 +9,7 @@ Security researcher. Life is about continuous learning.
 - **Karakeep** — [GHSA-436r-8p59-w4c3](https://github.com/karakeep-app/karakeep/security/advisories/GHSA-436r-8p59-w4c3) — Unbounded bookmark text and note size (database bloat / DoS) — CVSS 4.3 Medium — published 6 Dec 2026
 - **ntfy** — [GHSA-7xx5-g7x3-8c3r](https://github.com/binwiederhier/ntfy/security/advisories/GHSA-7xx5-g7x3-8c3r) — Email header injection via `{message}` placeholder in message title — CVSS 4.3 Medium — fixed in v2.38.4, 9 Dec 2026
 
-- **Meilisearch** — [write-up](https://github.com/setiabudhi21/meilisearch-api-key-log-disclosure) — Low-privileged `metrics.get` API key could read remote/export API keys from debug logs — reported 26 Nov 2026, fixed in v1.60.0 (PR #6771), 7 Dec 2026
+- **Meilisearch** — [write-up](https://github.com/setiabudhi21/meilisearch-api-key-log-disclosure) — Low-privileged `metrics.get` API key could read remote/export API keys from debug logs — reported 26 Nov 2026, fixed in [v1.60.0](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.0) ([PR #6771](https://github.com/meilisearch/meilisearch/pull/6771)), 7 Dec 2026
 
 Credited as reporter on the advisories above; the Meilisearch write-up documents its disclosure timeline.
 
