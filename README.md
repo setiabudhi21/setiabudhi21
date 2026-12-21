@@ -27,6 +27,10 @@ Security researcher. Life is about continuous learning.
 
 Credited as reporter on the advisories above; the Meilisearch write-up documents its disclosure timeline.
 
+## Contact
+
+- Email: [setiabudhi2103@gmail.com](mailto:setiabudhi2103@gmail.com)
+
 ## ☕ Support My Work
 
 If you find my security research or responsible disclosures valuable, you're welcome to support my independent work with a small voluntary donation.
