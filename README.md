@@ -25,7 +25,15 @@ Security researcher. Life is about continuous learning.
 
 - [Write-up](https://github.com/setiabudhi21/meilisearch-api-key-log-disclosure) — Low-privileged `metrics.get` API key could read remote/export API keys from debug logs — reported 26 Nov 2026, fixed in [v1.60.0](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.0) ([PR #6771](https://github.com/meilisearch/meilisearch/pull/6771)), 7 Dec 2026
 
-Credited as reporter on the advisories above; the Meilisearch write-up documents its disclosure timeline.
+### MLflow (1)
+
+- [Write-up](https://github.com/setiabudhi21/mlflow-otlp-unbounded-span-count) — Unbounded span count per OTLP trace-ingestion request (CWE-400) — reported 24 Nov 2026, accepted 30 Nov 2026, fixed in [v3.19.0](https://github.com/mlflow/mlflow/releases/tag/v3.19.0) ([PR #28285](https://github.com/mlflow/mlflow/pull/28285)), 21 Dec 2026
+
+### BlueWallet (1)
+
+- [Write-up](https://github.com/setiabudhi21/bluewallet-price-widget-wipes-preferences) — Removing the last Android price widget wiped all app preferences, including the Do-Not-Track opt-out — reported 26 Nov 2026, fixed in [v8.0.5](https://github.com/BlueWallet/BlueWallet/releases/tag/8.0.5) ([PR #9174](https://github.com/BlueWallet/BlueWallet/pull/9174)), 22 Dec 2026
+
+Credited as reporter on the advisories above; the Meilisearch, MLflow and BlueWallet write-ups document their disclosure timelines.
 
 ## Contact
 
